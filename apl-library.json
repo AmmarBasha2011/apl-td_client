@@ -1,0 +1,20 @@
+{
+  "name": "td_client",
+  "package": "td-client",
+  "version": "1.0.0",
+  "title": "مكتبة td_client — مكتبة tdclient للغة APL للغة APL",
+  "description": "مكتبة tdclient للغة APL. كلمات عربية للغة APL تلف حزمة tdclient.",
+  "entry": "td_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "td-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "td_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-td_client"
+}
